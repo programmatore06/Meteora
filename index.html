@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<title>METEORA</title>
+</head>
+<body>
+<h1 id="nomeMeteo">METEORA</h1>
+
+<div class="ricerca">
+    <input type="text" id="citta" placeholder="Cerca una città...">
+    <button id="cerca">Cerca</button>
+</div>
+
+<ul id="risultati">
+<!--Elenco delle città-->
+</ul>
+
+<h2 id="nomeCitta"></h2>
+
+<div id="iconeTempo"></div>
+
+<h3 id="previsioniTempoReale"></h3>
+
+<div class="pannelli">
+
+    <div class="pannello pannello-condizioni">
+        <h4 class="pannello-titolo">Condizioni attuali</h4>
+        <ul id="infoCondizioni" class="pannello-lista">
+        <!--Temperatura, vento, precipitazioni-->
+        </ul>
+    </div>
+
+    <div class="pannello pannello-ambiente">
+        <h4 class="pannello-titolo">Dettagli ambientali</h4>
+        <ul id="infoAmbiente" class="pannello-lista">
+        <!--Radiazione, pressione, terreno, ecc.-->
+        </ul>
+    </div>
+
+    <div class="pannello pannello-giorni">
+        <h4 class="pannello-titolo">Prossimi giorni</h4>
+        <div id="previsioniGiorni" class="giorni-griglia">
+        <!--Card dei giorni successivi-->
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
